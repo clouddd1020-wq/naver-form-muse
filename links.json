@@ -1,13 +1,7 @@
 {
-  "updated_at": "2026-12-24T09:38:03+09:00",
-  "count": 13,
+  "updated_at": "2026-12-25T09:43:06+09:00",
+  "count": 15,
   "links": [
-    {
-      "title": "부산시보 2026년 12월호 이벤트- 숨은그림 찾기(G20 정상회의는 부산으로!)",
-      "organizer": "부산광역시 공감소통담당관",
-      "deadline": "2026-12-24",
-      "url": "https://form.naver.com/response/KAE44iVO1pG"
-    },
     {
       "title": "<KTX매거진> 독자 설문 조사 이벤트",
       "organizer": "코레일 KTX매거진",
@@ -45,14 +39,20 @@
       "url": "https://form.naver.com/response/AfJ4VwFUBhq"
     },
     {
+      "title": "씨울프 설문 이벤트(12/29까지) 편의점 삼천원(30명)",
+      "organizer": "",
+      "deadline": "2026-12-29",
+      "url": "https://form.naver.com/response/4uyajkjGD3r"
+    },
+    {
       "title": "2026 코레일 베스트 서비스 국민투표",
-      "organizer": "12/31(목)",
+      "organizer": "한국철도공사",
       "deadline": "2026-12-31",
       "url": "https://form.naver.com/response/1sMoU0ZbSt3"
     },
     {
       "title": "SNS 만족도 조사 이벤트",
-      "organizer": "12/31(목)",
+      "organizer": "로그인 없이",
       "deadline": "2026-12-31",
       "url": "https://form.naver.com/response/2qAFTy4CL17"
     },
@@ -61,6 +61,12 @@
       "organizer": "",
       "deadline": "2026-12-31",
       "url": "https://form.naver.com/response/ELzF1DEjgGU"
+    },
+    {
+      "title": "가스는 ○○다 퀴즈 이벤트!",
+      "organizer": "한국가스공사",
+      "deadline": "2026-12-31",
+      "url": "https://form.naver.com/response/7ugj2OXSfoV"
     },
     {
       "title": "양극화 완화 정책제안 공모",
@@ -79,6 +85,12 @@
       "organizer": "",
       "deadline": "2027-01-08",
       "url": "https://form.naver.com/response/FJ79E5yC8NY"
+    },
+    {
+      "title": "서울주택도시개발공사 퀴즈-커피깁티100명",
+      "organizer": "",
+      "deadline": "2027-02-01",
+      "url": "https://form.naver.com/response/IMG7wP92VsG"
     }
   ]
 }
